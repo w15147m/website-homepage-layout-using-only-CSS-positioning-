@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>CSS Position Demo</title>
+ 
+</head>
+<body>
+    <!-- FIXED HEADER -->
+    <header class="header">
+        <div class="logo">Logo</div>
+        <nav class="nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="position-label">position: fixed</div>
+    </header>
+
+    <!-- FIXED SIDEBAR -->
+    <aside class="sidebar">
+        <h3>Menu</h3>
+        <ul>
+            <li><a href="#section1">Section 1</a></li>
+            <li><a href="#section2">Section 2</a></li>
+            <li><a href="#section3">Section 3</a></li>
+        </ul>
+        <div class="position-label">position: fixed</div>
+    </aside>
+
+    <!-- MAIN CONTENT WITH RELATIVE POSITION -->
+    <main class="main-content">
+        <div class="position-label">position: relative</div>
+        
+        <!-- ABSOLUTE POSITIONED BOXES -->
+        <div class="box1">
+            <strong>Box 1</strong><br>
+            Top: 20px<br>
+            Left: 50px
+            <div class="position-label">position: absolute</div>
+        </div>
+
+        <div class="box2">
+            <strong>Box 2</strong><br>
+            Top: 20px<br>
+            Right: 50px
+            <div class="position-label">position: absolute</div>
+        </div>
+
+        <div class="box3">
+            <strong>Box 3</strong><br>
+            Top: 150px<br>
+            Left: 200px
+            <div class="position-label">position: absolute</div>
+        </div>
+
+        <!-- STICKY BANNER -->
+        <div class="sticky-banner">
+            This banner sticks when you scroll!
+            <div class="position-label">position: sticky</div>
+        </div>
+
+        <!-- STATIC CONTENT -->
+        <div class="content">
+            <h2>Static Content (Normal Flow)</h2>
+            <p>This content uses the default position: static. It follows the normal document flow.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <div class="position-label">position: static</div>
+        </div>
+
+        <div class="content">
+            <h2>More Static Content</h2>
+            <p>Another section of normal content. Notice how it flows naturally after the previous section.</p>
+            <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        </div>
+
+        <div class="content">
+            <h2>Even More Content</h2>
+            <p>This demonstrates how static elements stack vertically in the document flow.</p>
+            <p>Scroll up and down to see how the sticky banner behaves!</p>
+        </div>
+         <div class="content">
+            <h2>Even More Content</h2>
+            <p>This demonstrates how static elements stack vertically in the document flow.</p>
+            <p>Scroll up and down to see how the sticky banner behaves!</p>
+        </div> <div class="content">
+            <h2>Even More Content</h2>
+            <p>This demonstrates how static elements stack vertically in the document flow.</p>
+            <p>Scroll up and down to see how the sticky banner behaves!</p>
+        </div> <div class="content">
+            <h2>Even More Content</h2>
+            <p>This demonstrates how static elements stack vertically in the document flow.</p>
+            <p>Scroll up and down to see how the sticky banner behaves!</p>
+        </div> <div class="content">
+            <h2>Even More Content</h2>
+            <p>This demonstrates how static elements stack vertically in the document flow.</p>
+            <p>Scroll up and down to see how the sticky banner behaves!</p>
+        </div> <div class="content">
+            <h2>Even More Content</h2>
+            <p>This demonstrates how static elements stack vertically in the document flow.</p>
+            <p>Scroll up and down to see how the sticky banner behaves!</p>
+        </div> <div class="content">
+            <h2>Even More Content</h2>
+            <p>This demonstrates how static elements stack vertically in the document flow.</p>
+            <p>Scroll up and down to see how the sticky banner behaves!</p>
+        </div>
+    </main>
+
+    <!-- FIXED BACK TO TOP BUTTON -->
+    <button class="back-to-top" onclick="window.scrollTo(0,0)">↑</button>
+
+</body>
+</html>
